@@ -14,7 +14,7 @@ public class Carro {
         System.out.println("----------------------");
         System.out.println("Nome: "+ this.nome);
         System.out.println("Velocidade maxima: "+ this.velocidadeMax);
-        System.out.println("Velocidade limitada: "+ this.velocidadeLmt);
+        System.out.println("Velocidade limitada: "+ Carro.velocidadeLmt);
         System.out.println("----------------------");
     }
 

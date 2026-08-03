@@ -6,17 +6,32 @@ public class Anime {
     private String tipo;
     private int episodios;
     private String genero;
+    private String estudio;
 
-    public Anime(String nome){
-        System.out.println("Construtor com parametro");
+    public Anime(String nome, String tipo, int episodios, String genero){
+        this();
         this.nome = nome;
-        this.tipo = "Anime";
+        this.tipo = tipo;
+        this.episodios = episodios;
+        this.genero = genero;
     }
+
+    public Anime(String nome, String tipo, int episodios, String genero, String estudio){
+        this(nome, tipo, episodios, genero);
+        this.estudio = estudio;
+    }
+
+    public Anime(){
+        System.out.println("\nConstrutor sem parametro");
+
+    }
+
     public void imprime(){
         System.out.println(this.nome);
         System.out.println(this.tipo);
         System.out.println(this.episodios);
         System.out.println(this.genero);
+        System.out.println(this.estudio);
     }
 
     public void init(String nome, String tipo, int episodios){
