@@ -11,6 +11,20 @@ public class Aluno {
         this.idade = idade;
     }
 
+    public Aluno(String nome, int idade, Seminario seminario) {
+        this.nome = nome;
+        this.idade = idade;
+        this.seminario = seminario;
+    }
+
+    public Seminario getSeminario() {
+        return seminario;
+    }
+
+    public void setSeminario(Seminario seminario) {
+        this.seminario = seminario;
+    }
+
     public String getNome() {
         return nome;
     }
